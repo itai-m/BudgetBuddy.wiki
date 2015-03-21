@@ -10,6 +10,6 @@ BudgetBuddy aims to give a comfortable solution for managing an either shared or
 * Getting informative metadata of your spending.
 
 ### License
-The TeachMe project is licensed under the open source BSD license.
+BudgetBuddy project is licensed under the open source BSD license.
 Copyright (c) 20014, Bookachoy & JCE All rights reserved.
 
