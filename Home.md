@@ -3,11 +3,12 @@
 Current version: http://rotem-project.appspot.com
 
 ### Introduction
-BudgetBuddy aims to give a comfortable solution for managing an either shared or private budget, such as:
-* Managing a household budget.
-* Setting up a collective payment for special occasions to track payment status of participants.
-* Assisting in collecting payments for a house committee.
-* Getting informative metadata of your spending.
+BudgetBuddy offers a simple solution for managing both shared and private budgets. It can be used to:
+* Manage household budgets
+* Set up collective payment systems for special occasions in order to track the payment status of participants
+* Assist in collecting maintenance fees for property management
+* Receive informative metadata of your spending
+* Allocate & track spending using budgeting calculator and category breakdown 
 
 ### Project Chatroom
 [![Join the chat at https://gitter.im/itai-m/Budget-Buddy](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/itai-m/Budget-Buddy?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
