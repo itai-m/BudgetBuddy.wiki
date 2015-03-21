@@ -1,5 +1,6 @@
 # Welcome to the Budget-Buddy wiki!
-[img]http://i.imgur.com/jaLeLIq.jpg[/img]
+
+![](http://i.imgur.com/jaLeLIq.jpg)
 
 Current version: http://rotem-project.appspot.com
 
