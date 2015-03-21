@@ -18,3 +18,7 @@
 
 ## Code Source Control
 * GitHub
+
+## Coding Conventions
+* Proper documentation.
+
