@@ -43,12 +43,12 @@
 ## Risk assessment
 * Risk: Dealing with an unfamiliar environment, for example: a new programming language.
 * Solution: Auto-didactic studying, closing in group meetings.  
-###
+
 <br>
 
 * Risk: Lack of teamwork experience and working on a big and complicated project.
 * Solution: Following the development cycle of the selected development module, and sticking to the time table.
-###
+
 <br>
 
 * Risk: Lack of appeal, losing users to new similar products.
