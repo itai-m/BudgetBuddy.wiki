@@ -10,7 +10,7 @@ BudgetBuddy aims to give a comfortable solution for managing an either shared or
 * Getting informative metadata of your spending.
 
 ### Project Chatroom
-https://gitter.im/itai-m/Budget-Buddy
+[![Join the chat at https://gitter.im/itai-m/Budget-Buddy](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/itai-m/Budget-Buddy?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
 
 ### License
 BudgetBuddy project is licensed under the open source BSD license.
