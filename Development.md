@@ -16,5 +16,5 @@
 ## Distribution
 * Google App Engine
 
-## Code source control
+## Code Source Control
 * GitHub
