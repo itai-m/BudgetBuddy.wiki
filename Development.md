@@ -1,1 +1,20 @@
-Development
+# Development
+
+## Programming Languages
+### Server Side
+* PHP
+* Python
+* SQL
+
+### Client Side
+* JavaScript
+
+## Technologies 
+* Google API
+* Google App Engine
+
+## Distribution
+* Google App Engine
+
+## Code source control
+* GitHub
