@@ -1,7 +1,7 @@
 # Team
 ### Team members
-Nadav Luzzato
-Itai Michael
-Rotem Nehama
+Nadav Luzzato<br>
+Itai Michael<br>
+Rotem Nehama<br>
 Liran Ben-Gida
 
