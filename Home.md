@@ -15,4 +15,4 @@ BudgetBuddy offers a simple solution for managing both shared and private budget
 
 ### License
 BudgetBuddy project is licensed under the open source BSD license.
-Copyright (c) 20015, BudgetBuddy & JCE All rights reserved.
+Copyright (c) 2015, BudgetBuddy & JCE All rights reserved.
