@@ -1,7 +1,19 @@
 # Team
 ### Team members
-Nadav Luzzato<br>
-Itai Michael<br>
-Rotem Nehama<br>
-Liran Ben-Gida
+[Nadav Luzzato](https://github.com/nadav2051)<br>
+[Itai Michael](https://github.com/itai-m)<br>
+[Rotem Nehama](https://github.com/rotemne)<br>
+[Liran Ben-Gida](https://github.com/liranbg)
 
+### Reviewers
+* JetServer Webhosting Services - [JetServer](http://jetserver.co.il)<br>
+
+### Team Values
+* Credibility.
+* Discipline.
+* Punctuality. 
+* Professionalism.
+
+### Communication
+* [Gitter IM Chat](https://gitter.im/itai-m/Budget-Buddy)
+* [GitHub Project Page](https://github.com/itai-m/Budget-Buddy)
