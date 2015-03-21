@@ -20,7 +20,20 @@
 
 
 ## Stages
-### Planing stage
-* Initial design of the project.
+### Brainstorming stage
+* Discussing and establishing the general form of the project principles, supported features, behaviou
+### Planing & design stage
+* Initial design of the project - prototype.
 * Deeper understanding of the project requirements vs. the current abilities of the team. 
 * Testing and selecting tools for the project, such as: Deployment environment, Programming languages, Code source control environment.
+### Development stage
+* Developing the product and releasing a beta.
+* Surveying crowd opinion for future iterations of the project.
+### Quality assurance stage
+* Feedback from reviewers.
+* Resolving bug sightings.
+### Distribution stage
+* Releasing the final product.
+* Reaping the profits.
+
+##
