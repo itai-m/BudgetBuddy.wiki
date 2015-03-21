@@ -40,4 +40,7 @@
 * Releasing the final product.
 * Reaping the profits.
 
-##
+## Risk assessment
+* Dealing with an unfamiliar environment, for example: a new programming language.
+* Lack of teamwork experience and working on a big and complicated project.
+* Lack of appeal, losing users to new similar products.
