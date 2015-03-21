@@ -14,6 +14,7 @@
 * User profile.
 * Shared collective payment - creator manually confirm payments of other users.
 * Graphical representation of spending / earning (Optional).
+
 ### Out
 * No actual confirmation of payments (Trust driven).
 
