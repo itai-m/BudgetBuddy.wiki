@@ -19,3 +19,11 @@
 * No actual confirmation of payments (Trust driven).
 
 
+## Stages
+### Planing stage
+* Initial design of the project.
+* Deeper understanding of the project requirements vs. the current abilities of the team. 
+* Testing and selecting tools for the project, such as:
+** Deployment environment.
+** Programming languages. 
+** Code source control environment.
