@@ -41,6 +41,11 @@
 * Reaping the profits.
 
 ## Risk assessment
-* Dealing with an unfamiliar environment, for example: a new programming language.
-* Lack of teamwork experience and working on a big and complicated project.
-* Lack of appeal, losing users to new similar products.
+* Risk: Dealing with an unfamiliar environment, for example: a new programming language.
+* Solution: Auto-didactic studying, closing in group meetings.  
+
+* Risk: Lack of teamwork experience and working on a big and complicated project.
+* Solution: Following the development cycle of the selected development module, and sticking to the time table.
+
+* Risk: Lack of appeal, losing users to new similar products.
+* Solution: Surveying crowd opinions, in order to understand and detect a change in the performances of the users.
