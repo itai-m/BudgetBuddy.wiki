@@ -9,9 +9,9 @@
 * JetServer Webhosting Services - [JetServer](http://jetserver.co.il)<br>
 
 ### Team Values
-* Credibility.
+* Integrity.
 * Discipline.
-* Punctuality. 
+* Accountability. 
 * Professionalism.
 
 ### Communication
