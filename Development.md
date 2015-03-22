@@ -24,5 +24,5 @@
 
 ## Application Design
 ![](http://i59.tinypic.com/2hyjhvr.png)
-i[](http://imgur.com/anKE0lb)
+![](http://imgur.com/anKE0lb)
 
