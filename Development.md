@@ -22,3 +22,6 @@
 ## Coding Conventions
 * Proper documentation.
 
+## Application Design
+![](http://i59.tinypic.com/2hyjhvr.png)
+
