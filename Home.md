@@ -1,4 +1,4 @@
-# Welcome to the Budget-Buddy wiki!
+# Welcome to the BudgetBuddy wiki!
 
 ![](http://i.imgur.com/jaLeLIq.jpg)
 
