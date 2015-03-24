@@ -16,5 +16,5 @@ BudgetBuddy offers a simple solution for managing both shared and private budget
 [![Join the chat at https://gitter.im/itai-m/Budget-Buddy](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/itai-m/Budget-Buddy?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
 
 ### License
-BudgetBuddy project is licensed under the open source BSD license.
-Copyright (c) 2015, BudgetBuddy & JCE All rights reserved.
+BudgetBuddy project is part of Software Engineering course at JCE.
+See more at the [Course Wiki](https://github.com/jce-il/se-class/wiki)
