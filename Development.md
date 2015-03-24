@@ -2,7 +2,6 @@
 
 ## Programming Languages
 ### Server Side
-* PHP
 * Python
 * SQL
 
