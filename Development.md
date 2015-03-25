@@ -3,8 +3,7 @@
 ## Programming Languages
 ### Server Side
 * Python
-* SQL
-* Google Database
+* Google DataStore
 
 ### Client Side
 * JavaScript
