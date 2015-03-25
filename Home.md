@@ -13,7 +13,7 @@ BudgetBuddy offers a simple solution for managing both shared and private budget
 * Allocate & track spending using budgeting calculator and category breakdown 
 
 ### Project Chatroom
-[![Join the chat at https://gitter.im/itai-m/Budget-Buddy](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/itai-m/Budget-Buddy?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
+[![Join the chat at https://gitter.im/itai-m/Budget-Buddy](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/itai-m/BudgetBuddy?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
 
 ### License
 BudgetBuddy project is part of Software Engineering course at JCE.
