@@ -23,7 +23,7 @@ When a budget manager or a budget user needs to add an entry, several fields mus
 
 ## FAQ.
 **Q**: What are tags?
-**A**: Tags are an instrument that assist mapping the spending for each budget. 
+**A**: Tags are an instrument that assist mapping the spending for each budget. <br>
 When displaying the "Pie" chart for the spending on a budget, the cake will be represented by slices of 'tags' and their accumulated sum (for each tag).
 
 **Q**: What does being a premium user entitles?<br>
