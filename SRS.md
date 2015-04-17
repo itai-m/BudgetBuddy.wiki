@@ -1,1 +1,1 @@
-[Software Requirements Specification Document](https://www.dropbox.com/s/d8sdmlonvm4p5vj/srsv3.docx?dl=0)
+[Software Requirements Specification Document](https://github.com/itai-m/BudgetBuddy/blob/master/projectPlanningFiles/srsv4.docx)
