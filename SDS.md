@@ -3,17 +3,19 @@ This document purpose is to design the implementation of "BudgetBuddy" in terms 
 
 ## 1. Capabilities & Risks 
 
+[SDS - Software Design Specification Document](https://github.com/itai-m/BudgetBuddy/raw/master/projectPlanningFiles/SDS.docx)
+
 |  -  | Capabilities  | Description           | Risks |
 | --- | ------------- | ----------------------| ----- |
 |  0. | General      |         | • Team not familiar with python . |
-|  1. | Register     | In order to use BudgetBuddy service ,user will need to register service by service registration or by google account. |   $12 |       
-|  2. | Login | In order to get access to Budgeteer account, user need to login to BudgetBuddy.  |    $1 | 
-|  3. | Create Budget |  In order to manage expenses for a specific occasion, Budgeteer need to create a Budget.       | • Team not familiar with python . |
-|  4. | View a Budget | In order to get information regarding a budget budgeteer member of.   |   $12 |       
-|  5. | Edit Entries | In order to edit entries in the budget. Permissions: budgeteer Manager Or Partner            |    $1 |    
-|  6. | Edit proprieties | In order to  set up the budget properties Permissions: budgeteer Manager Or Partner       | • Team not familiar with python . |
-|  7. | Add\Remove Budgeteers | In Order share the access of the budget. Permissions: budgeteer Manager |   $12 |       
-|  8. | Logout| In case budgeteer want to finish the session.            |    $1 |    
-|  9. | Forget Password | In case budgeteer forget his password and want to restore the password to get access to service .              |    $1 |   
-|  10. | Invite a friend | In case budgeteer wants to share budget  with non member of service              |    $1 |   
-|  11. | Site navigation | In order to get information about company  and help  use the service.            |    $1 |   
+|  1. | Register     | In order to use BudgetBuddy service ,user will need to register service by service registration or by google account. | •	No team experience in google API.<br> •	No team experience in DataStore.<br> **Solution**: learn and test the google API & DataStore. |      
+|  2. | Login | In order to get access to Budgeteer account, user need to login to BudgetBuddy.  |   •	Hacking to Budgeteer account. <br>**Solution**: create authentication by google authentication or by service authentication. | 
+|  3. | Create Budget |  In order to manage expenses for a specific occasion, Budgeteer need to create a Budget.       | •	No team experience in DataStore, creating budget will cause save data in DataStore. <br>**Solution**: learn and test DataStore. |
+|  4. | View a Budget | In order to get information regarding a budget budgeteer member of.   |  •	No team experience in DataStore ,view budget cause query on data in DataStore.<br> •	No team experience in creating  statistics  analyze. <br>**Solution**: learn and test DataStore and create methods that analyze our data and give statistic results. |       
+|  5. | Edit Entries | In order to edit entries in the budget. Permissions: budgeteer Manager Or Partner            |    •	No team experience in DataStore , Edit Entries cause add data or change exist data in DataStore.<br> **Solution**: learn and test DataStore. |    
+|  6. | Edit proprieties | In order to  set up the budget properties Permissions: budgeteer Manager Or Partner       | •	No team experience in DataStore , Edit proprieties cause add data or change exist data in DataStore.<br>**Solution**: learn and test DataStore. |
+|  7. | Add\Remove Budgeteers | In Order share the access of the budget. Permissions: budgeteer Manager |   •	No team experience in DataStore, Add\Remove Budgeteers cause add\delete data in DataStore.<br> **Solution**: learn and test DataStore. |       
+|  8. | Logout| In case budgeteer want to finish the session.            |    •	No predictable risks  |    
+|  9. | Forget Password | In case budgeteer forget his password and want to restore the password to get access to service .              |    •	No predictable risks  |   
+|  10. | Invite a friend | In case budgeteer wants to share budget  with non member of service              |    •	No predictable risks  |   
+|  11. | Site navigation | In order to get information about company  and help  use the service.            |    •	No predictable risks  |   
