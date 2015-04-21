@@ -1,7 +1,7 @@
-
+## Introduction 
 This document purpose is to design the implementation of "BudgetBuddy" in terms of architecture and data storage.
 
-## 1.Capabilities & Risks 
+## 1. Capabilities & Risks 
 
 |  -  | Capabilities  | Description           | Risks |
 | --- | ------------- | ----------------------| ----- |
