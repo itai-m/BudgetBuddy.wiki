@@ -22,11 +22,13 @@ This document purpose is to provide a design for the implementation of "BudgetBu
 [Deployment Diagram](http://i.imgur.com/X9vo0Iv.jpg)
 
 ## 3. CRC Cards & Class/Object
-
+[CRC Cards](http://i.imgur.com/hJJoc7X.jpg)
+<br>
 [ Class/Object Diagrams](http://i.imgur.com/axF6WUM.jpg)
 
 ## 4. Sequence Diagrams
-[Possible post-budget creation scenarios](http://i.imgur.com/tyJx0gS.jpg)
+[Possible post-budget creation scenarios](http://i.imgur.com/tyJx0gS.jpg) 
+<br>
 [Registration or signing in with Google service scenario](http://i.imgur.com/Vqief2c.jpg)
 
 ## 5. Persistence
@@ -37,4 +39,11 @@ There are no non-functional requirements at this stage.
 
 ## 7. Risks Management
 
+
+|  Risks  |The severity of the impact on the project  | Probability that the risk will occur |What steps will performed lowering risk |If the risk is realized |
+| --- | ------------- | ----------------------| ----- | ----|
+| Spam Bots | Spam bots that submit garbage values to the database (Google's Datastore) and corrupt the authenticity of the data (Global statistics won't be as accurate)| The probability for this risk to occur is a function of the exposure the service gets | A captcha on the registration page and an additional captcha that will appear on the entry submission form after a user have submitted several entries in an improbable timeframe| Find the offending users and remove all their entries from the database|
+|Denial of Service | Overload the website with requests that cause the website to work slowly or not at all|As mentioned above, the probability is a function of the exposure and success level of the service| Using CDN services such as Cloudflare to help mitigate the attacks | Once a DoS attack has been identified, the CDN will be turned on to help mitigate the attack|  
+|Brute Force Attacks | Hack a Budgeteer account by brute forcing the password and tamper with the data|Depends on the will of the person to get the information| After 2 failed login attempts a captcha will be added to the login page| Reset the user's password, send it to his mail, and block attacker |  
 ## 8. User Manual
+[User Manual](https://github.com/itai-m/BudgetBuddy/wiki/User-Manual)
