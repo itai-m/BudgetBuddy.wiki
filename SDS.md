@@ -1,5 +1,5 @@
 ## Introduction 
-This document purpose is to design the implementation of "BudgetBuddy" in terms of architecture and data storage.
+This document purpose is to provide a design for the implementation of "BudgetBuddy" in terms of architecture and data storage.
 
 ## 1. Capabilities & Risks 
 
@@ -19,13 +19,22 @@ This document purpose is to design the implementation of "BudgetBuddy" in terms 
 |  11. | Site navigation | In order to get information about company  and help  use the service.            |    $1 |   
 
 ## 2. Deployment Diagrams
+[Deployment Diagram](http://i.imgur.com/X9vo0Iv.jpg)
 
 ## 3. CRC Cards & Class/Object
 
+[ Class/Object Diagrams](http://i.imgur.com/axF6WUM.jpg)
+
 ## 4. Sequence Diagrams
+[Possible post-budget creation scenarios](http://i.imgur.com/tyJx0gS.jpg)
+[Registration or signing in with Google service scenario](http://i.imgur.com/Vqief2c.jpg)
 
 ## 5. Persistence
+[Persistence Diagram](http://i.imgur.com/nJPeTss.jpg)
 
 ## 6. Non Functional Requests
+There are no non-functional requirements at this stage.
 
 ## 7. Risks Management
+
+## User Manual
