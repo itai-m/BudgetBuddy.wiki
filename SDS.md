@@ -1,10 +1,12 @@
 
-[SDS - Software Design Specification Document](https://github.com/itai-m/BudgetBuddy/raw/master/projectPlanningFiles/SDS.docx)
+This document purpose is to design the implementation of "BudgetBuddy" in terms of architecture and data storage.
+
+## 1.Capabilities & Risks 
 
 |  -  | Capabilities  | Description           | Risks |
 | --- | ------------- | ----------------------| ----- |
 |  0. | General      |         | • Team not familiar with python . |
-|  1. | Register     | In order to use BudgetBuddy service ,user will need to register service by service registration or by google account. | •	No team experience in google API.<br> •	No team experience in DataStore.<br> **Solution**: learn and test the google API & DataStore. |      
+|  1. | Register     | In order to use BudgetBuddy service ,user will need to register service by service registration or by google account. |   $12 |       
 |  2. | Login | In order to get access to Budgeteer account, user need to login to BudgetBuddy.  |    $1 | 
 |  3. | Create Budget |  In order to manage expenses for a specific occasion, Budgeteer need to create a Budget.       | • Team not familiar with python . |
 |  4. | View a Budget | In order to get information regarding a budget budgeteer member of.   |   $12 |       
