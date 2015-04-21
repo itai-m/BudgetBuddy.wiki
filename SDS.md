@@ -37,4 +37,4 @@ There are no non-functional requirements at this stage.
 
 ## 7. Risks Management
 
-## User Manual
+## 8. User Manual
