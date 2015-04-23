@@ -3,7 +3,6 @@ This document purpose is to design the implementation of "BudgetBuddy" in terms 
 
 ## 1. Capabilities & Risks 
 
-[SDS - Software Design Specification Document](https://github.com/itai-m/BudgetBuddy/raw/master/projectPlanningFiles/SDS.docx)
 
 |  -  | Capabilities  | Description           | Risks |
 | --- | ------------- | ----------------------| ----- |
