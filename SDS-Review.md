@@ -20,9 +20,9 @@
 
 ## SDS Review 3
 
-**Reviewer Name:**RitaMar
+**Reviewer Name:**
 <br><br>
-**Reviewer Project Name:**Attender
+**Reviewer Project Name:**
 <br><br>
 **Review:** (Insert youre review here)
 
