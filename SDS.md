@@ -1,8 +1,6 @@
 ## Introduction 
 This document purpose is to design the implementation of "BudgetBuddy" in terms of architecture and data storage.
 
-TEST LINKS:
-[ROTEM CLICK ME](#6-non-functional-requirements)
 ## 1. Capabilities & Risks 
 
 
