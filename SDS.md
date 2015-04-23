@@ -36,7 +36,7 @@ This document purpose is to design the implementation of "BudgetBuddy" in terms 
 ## 5. Persistence 
 [Persistence Diagram](http://i.imgur.com/nJPeTss.jpg) 
  
-## 6. Non Functional Requests 
+## 6. Non Functional Requirements
 There are no non-functional requirements at this stage. 
 
 ## 7. Risks Management 
