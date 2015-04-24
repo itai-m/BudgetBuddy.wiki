@@ -1,1 +1,1 @@
-[Software Requirements Specification Document](https://github.com/itai-m/BudgetBuddy/blob/master/projectPlanningFiles/srsv4.docx)
+[Software Requirements Specification Document](https://github.com/itai-m/BudgetBuddy/blob/master/ProjectPlanningFiles/srsv4.docx)
