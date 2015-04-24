@@ -22,4 +22,4 @@ ZFR focus on organize the management and infrastructure aspects without product 
 
 ## Prototype
 
-[Current Prototype Version](http://rotem-project.appspot.com)
+[Current Prototype Version](http://budgetbuddy00.wix.com/main)
