@@ -29,10 +29,17 @@ In the [Source Code Directory](https://github.com/itai-m/BudgetBuddy/tree/master
 * Models - Directory contain
 
 ### How to compile the project?
+Using Google-App Engine - more explanation can be found at [Google App Engine with Python Guide](https://cloud.google.com/appengine/docs/python/gettingstartedpython27/introduction)
 
 ### How to debug the project?
+* Chrome's 'Inspect Element' to debug within a browser (javascript, html and css debugging)
+<br>
+* Pycharm Debugger (Python)
 
 ### How to prepare a new version?
+The new version will appear at our page under 'master' branch.
+<br>
+The version number depends on the milestone we'll have during the new version development
 
 ### How to get the list of bugs and get task to work on bug
 Each bug will be found in [Product Backlog](https://github.com/itai-m/BudgetBuddy/issues?q=is%3Aopen+is%3Aissue) under the label Bug.
