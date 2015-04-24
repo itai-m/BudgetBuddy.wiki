@@ -50,4 +50,4 @@ When displaying the "Pie" chart for the spending on a budget, the cake will be r
 
 In case you found bug in BudgetBuddy please report in one of the next ways:
 * BudgetBuddy email - <budgetbuddy00@gmail.com>
-* Add a new issue with "bug" label to our repository.
+* GitHub - [Issues Page](https://github.com/itai-m/BudgetBuddy/issues/new)
