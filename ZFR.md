@@ -17,7 +17,7 @@ ZFR focus on organize the management and infrastructure aspects without product 
 
 [User Manual](https://github.com/itai-m/BudgetBuddy/wiki/User-Manual)
 <br>
-[Developer Guide]()
+[Developer Guide](https://github.com/itai-m/BudgetBuddy/wiki/Developer-Guide)
 
 
 ## Prototype
