@@ -12,8 +12,8 @@ In this iteration, we choose to implement the following user stories defined in 
     * Register Page
     * Logout Functionality
 
-# Unit Test to Determine Successful Completion of the Iteration
-User will be able to create an account, log in into the created account, view the site navigation menu, and log out from the account.
+# Unit Test
+To determine successful completion of the iteration, user will be able to create an account, log in into the created account, view the site navigation menu, and log out from the account.
 
 # Product Owner
 TBD.
