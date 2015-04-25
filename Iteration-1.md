@@ -1,5 +1,12 @@
+# User Stories for Iteration 1
+In this iteration, we choose to implement the following user stories defined in the [SRS](https://github.com/itai-m/BudgetBuddy/blob/master/ProjectPlanningFiles/srsv4.docx) <br>
+- US1: Login
+- US2: Register
+- US6: Site Navigation
+- US7: Logout
+
 # Goals
-- Provide an initial product that supports the most basic functions of the service 
+- Provide an initial product that supports the most basic functions of the service, derived from the user stories that needs implementation.
     * Site Navigation Interface
     * Login Page
     * Register Page
