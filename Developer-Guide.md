@@ -26,7 +26,8 @@ THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND 
 In the [Source Code Directory](https://github.com/itai-m/BudgetBuddy/tree/master/SourceCode) you will find the directories and files:
 
 * web - Directory contain all project web pages.
-* Models - Directory contain
+* Models - Directory contain defines to DB models.
+* API - Directory for Google API.
 
 ### How to compile the project?
 Using Google-App Engine - more explanation can be found at [Google App Engine with Python Guide](https://cloud.google.com/appengine/docs/python/gettingstartedpython27/introduction)
