@@ -20,7 +20,7 @@ This document purpose is to design the implementation of "BudgetBuddy" in terms 
 |  11. | Site navigation | In order to get information about company  and help  use the service.            |    •	No predictable risks  |   
 
 ## 2. Deployment Diagrams 
-[Deployment Diagram](http://i.imgur.com/X9vo0Iv.jpg) 
+[Deployment Diagram](https://www.dropbox.com/s/8qkphhyz1rcjsq0/Drawing2.png) 
 
 ## 3. CRC Cards & Class/Object 
 [CRC Cards](http://i.imgur.com/hJJoc7X.jpg) 
