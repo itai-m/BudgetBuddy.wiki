@@ -20,14 +20,14 @@ This document purpose is to design the implementation of "BudgetBuddy" in terms 
 |  11. | Site navigation | In order to get information about company  and help  use the service.            |    •	No predictable risks  |   
 
 ## 2. Deployment Diagrams 
-[Deployment Diagram](https://www.dropbox.com/s/8qkphhyz1rcjsq0/Drawing2.png) 
+[Deployment Diagram](http://i.imgur.com/X9vo0Iv.jpg) 
 
 ## 3. CRC Cards & Class/Object 
 [CRC Cards](http://i.imgur.com/hJJoc7X.jpg) 
 <br> 
 [ Class/Object Diagrams](http://i.imgur.com/axF6WUM.jpg) 
 
-## 4. Sequence Diagrams 
+## 4. Statechart Diagrams 
 [Possible post-budget creation scenarios](http://i.imgur.com/tyJx0gS.jpg)  
 <br> 
 [Registration or signing in with Google service scenario](http://i.imgur.com/Vqief2c.jpg) 
@@ -36,7 +36,9 @@ This document purpose is to design the implementation of "BudgetBuddy" in terms 
 [Persistence Diagram](http://i.imgur.com/nJPeTss.jpg) 
  
 ## 6. Non Functional Requirements
-There are no non-functional requirements at this stage. 
+* Google App Engine - cloud storage for the project.
+* Datastore- datastoring method.
+* Google API - methods of registering to the service.
 
 ## 7. Risks Management 
 
