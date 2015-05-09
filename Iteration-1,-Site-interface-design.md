@@ -34,7 +34,7 @@ TBD.
 [Iteration 1 Goals - Github Issues](https://github.com/itai-m/BudgetBuddy/milestones/Iteration%201%20-%20MVP) <br>
 [Iteration 1 Goals - Gissues](http://gissues.com/?repo=itai-m%2FBudgetBuddy)
 
-# Before And After Pictures Of Task Board
+# Before And After Task Board
   (TO DO)
 # Iteration Summary
   (TO DO)
