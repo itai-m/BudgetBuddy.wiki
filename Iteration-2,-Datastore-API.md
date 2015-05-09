@@ -30,7 +30,7 @@ TBD.
 # Relevant Diagram
 [Persistence Diagram](http://i.imgur.com/nJPeTss.jpg) 
 
-# Before And After Pictures Of Task Board
+# Before And After Task Board
   (TO DO)
 # Iteration Summary
   (TO DO)
