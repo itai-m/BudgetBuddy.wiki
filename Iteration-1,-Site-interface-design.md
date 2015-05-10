@@ -35,6 +35,9 @@ TBD.
 [Iteration 1 Goals - Gissues](http://gissues.com/?repo=itai-m%2FBudgetBuddy)
 
 # Before And After Task Board
-  (TO DO)
+## Before
+[Imgur](http://i.imgur.com/ZeiTYrg.png)
+## After
+   [Imgur](http://i.imgur.com/AJgo7X0.png)
 # Iteration Summary
   (TO DO)
