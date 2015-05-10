@@ -17,20 +17,32 @@
 # Unit Test
 To determine successful completion of the iteration, we check all the service functionality of submit,retreive and modify data to BudgetBuddy DB.
 
-# Product Owner
+# Roles
+
+### Product Owner
 TBD.
 
-# Scrum Master
-TBD.
+### Scrum Master
+Rotem
+
+### Develop
+Nadav <br>
+Itai <br>
+Liran 
+
+### Testing
+Rotem
 
 # Iteration Goals Progression
 [Iteration 2 Goals - Github Issues](https://github.com/itai-m/BudgetBuddy/milestones/Iteration%202) <br>
 [Iteration 2 Goals - Gissues](http://gissues.com/?repo=itai-m%2FBudgetBuddy)
 
 # Relevant Diagram
-[Persistence Diagram](http://i.imgur.com/nJPeTss.jpg) 
+[Persistence Diagram](http://i.imgur.com/nJPeTss.jpg)
+[CRC Cards](http://i.imgur.com/hJJoc7X.jpg)
 
 # Before And After Task Board
-  (TO DO)
+### Before
+[Imgur](http://i.imgur.com/ZeiTYrg.png)
 # Iteration Summary
   (TO DO)
