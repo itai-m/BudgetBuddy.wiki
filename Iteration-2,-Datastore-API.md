@@ -41,8 +41,13 @@ Rotem
 [Persistence Diagram](http://i.imgur.com/nJPeTss.jpg)
 [CRC Cards](http://i.imgur.com/hJJoc7X.jpg)
 
-# Before And After Task Board
-### Before
-[Imgur](http://i.imgur.com/ZeiTYrg.png)
+
+
+
 # Iteration Summary
-  (TO DO)
+## Before Task Board
+[Imgur](http://i.imgur.com/ZeiTYrg.png)
+## After Task Board
+TODO
+# Meetings Summary
+TODO
