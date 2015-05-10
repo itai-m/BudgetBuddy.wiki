@@ -49,5 +49,5 @@ Rotem
 [Imgur](http://i.imgur.com/ZeiTYrg.png)
 ## After Task Board
 TODO
-# Meetings Summary
+## Meetings Summary
 TODO
