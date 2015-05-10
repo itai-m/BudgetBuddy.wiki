@@ -24,11 +24,24 @@
 # Unit Test
 To determine successful completion of the iteration, we check all the site skeleton and transitions between the pages,including 404 page in case of incorrect address.
 
-# Product Owner
+# Roles
+
+### Product Owner
 TBD.
 
-# Scrum Master
-TBD.
+### Scrum Master
+Rotem
+
+### Develop
+Nadav <br>
+Itai <br>
+Rotem
+
+### First Site Skeleton Develop
+Liran
+
+### Testing
+Liran
 
 # Iteration Goals Progression
 [Iteration 1 Goals - Github Issues](https://github.com/itai-m/BudgetBuddy/milestones/Iteration%201%20-%20MVP) <br>
@@ -40,4 +53,4 @@ TBD.
 ## After
    [Imgur](http://i.imgur.com/AJgo7X0.png)
 # Iteration Summary
-  (TO DO)
+  [Iteration 1 Summary](https://github.com/itai-m/BudgetBuddy/raw/dev/ProjectPlanningFiles/Iteration1/summary.docx)
