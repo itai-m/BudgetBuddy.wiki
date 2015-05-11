@@ -8,21 +8,21 @@
 |----------|---------------------------------------|
 |    1     | Implement landing page - guest master page |
 |    2     | Implement login page|
-|    3     | Implement user master pag|
+|    3     | Implement user master page|
 |    4     | Implement registration page|
 |    5     | Implement user profile settings page|
-|    6     | Implemente create budget page|
+|    6     | Implement create budget page|
 |    7     | Implement view a budget page|
 |    8     | Implement user budgets page|
 |    9     | Implement edit budget entry page|
 |    10    | Implement edit budget properties page|
 |    11    | Implement about us page|
 |    12    | Implement help page|
-|    13    | Implement forget a password page|
+|    13    | Implement forgot a password page|
 |    14    | Implement 404 error page|
 
 # Unit Test
-To determine successful completion of the iteration, we check all the site skeleton and transitions between the pages,including 404 page in case of incorrect address.
+To determine successful completion of the iteration, We run through the site interface and verify transitions between the pages, including 404 page in case of incorrect address.
 
 # Roles
 
@@ -32,12 +32,12 @@ TBD.
 ### Scrum Master
 Rotem
 
-### Develop
+### Developers
 Nadav <br>
 Itai <br>
 Rotem
 
-### First Site Skeleton Develop
+### First Site Skeleton Developer
 Liran
 
 ### Testing
