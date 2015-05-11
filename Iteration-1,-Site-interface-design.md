@@ -22,7 +22,7 @@
 |    14    | Implement 404 error page|
 
 # Unit Test
-To determine successful completion of the iteration, We run through the site interface and verify transitions between the pages, including 404 page in case of incorrect address.
+To determine successful completion of the iteration, we run through the site interface and verify transitions between the pages, including 404 page in case of incorrect address.
 
 # Roles
 
