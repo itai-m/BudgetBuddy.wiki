@@ -7,7 +7,7 @@
 | #        |           Title                       | 
 |----------|---------------------------------------|
 |    1     | Implement landing page - guest master page |
-|    2     | Implement logIn page|
+|    2     | Implement login page|
 |    3     | Implement user master pag|
 |    4     | Implement registration page|
 |    5     | Implement user profile settings page|
