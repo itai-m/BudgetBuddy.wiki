@@ -34,7 +34,7 @@ Liran
 Rotem
 
 # Iteration Goals Progression
-[Iteration 2 Goals - Github Issues](https://github.com/itai-m/BudgetBuddy/milestones/Iteration%202) <br>
+[Iteration 2 Goals - Github Issues](https://github.com/itai-m/BudgetBuddy/milestones/Iteration%202%20-%20Datastore%20API) <br>
 [Iteration 2 Goals - Gissues](http://gissues.com/?repo=itai-m%2FBudgetBuddy)
 
 # Relevant Diagram
