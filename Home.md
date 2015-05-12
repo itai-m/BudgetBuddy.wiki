@@ -2,7 +2,7 @@
 
 ![](http://i.imgur.com/jaLeLIq.jpg)
 
-Current version: http://rotem-project.appspot.com
+Current version: http://budgetbuddy001.appspot.com/
 
 ### Introduction
 BudgetBuddy offers a simple solution for managing both shared and private budgets. It can be used to:
