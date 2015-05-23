@@ -31,7 +31,7 @@ To determine successful completion of the iteration, we check all the service fu
 |    3     | Logout functionality | Destroys the cookie in the clients host, after logging out client shouldn't be able to view any of the privileged pages (Pages that requires being logged in). |
 |    4     | View all budgeteer budgets list functionality | Verify that all the Budget objects are presented with the appropriate functionality for each Budget, derived from the Budgeteer permission in that specific Budget. |
 |    5     | Edit budgeteer properties functionality | Verify that the Edit Budgeteer Properties page is loaded with the correct Budgeteer information, and after submitting the changes, verify that all changes has been applied. |
-|    6     | Add & Edit budget entries functionality | |
+|    6     | Add & Edit budget entries functionality | Adding entry: After submitting the entry, verify that it is being displayed in the Budget page.<br>Editing entry: Verify that the Edit an Entry page is loaded with the correct Entry data, and after submitting the changes, verify that the changes has been applied.|
 |    7     | Edit budget properties functionality | |
 |    8     | Viewing a budget functionality | |
 |    9     | Budget creation functionality | |
