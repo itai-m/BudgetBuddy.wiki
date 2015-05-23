@@ -34,7 +34,7 @@ To determine successful completion of the iteration, we check all the service fu
 |    6     | Add & Edit budget entries functionality | Adding entry: After submitting the entry, verify that it is being displayed in the Budget page.<br>Editing entry: Verify that the Edit an Entry page is loaded with the correct Entry data, and after submitting the changes, verify that the changes has been applied.|
 |    7     | Edit budget properties functionality | Verify that the Edit Budget Properties page is loaded with the correct Budget information, and after submitting the changes, verify that all changes has been applied. | 
 |    8     | Viewing a budget functionality  | Verify that all Budget entries are present, and derived from permissions, the ability to add, remove, or edit entries. additionally, verify that the budget data is displayed correctly in the pie charts. |
-|    9     | Budget creation functionality | |
+|    9     | Budget creation functionality | Verifying that after creating a Budget, the Budget indeed appears in the Budgets page, additionally, verify that the budget appears in the Budget page of all the other Budgeteers included in this Budget with the correct permission - Manager permission for the creator, Partner/Viewer permission for every other Budgeteer included. |
 |    10    | Notifications functionality | |
 
 # Roles
