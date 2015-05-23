@@ -21,8 +21,7 @@
 
 
 
-# Unit Test
-To determine successful completion of the iteration, we check all the service functionality of submit,retreive and modify data to BudgetBuddy DB.
+# Unit Tests
 
 | #        |           Unit Test                       | Outcome |
 |----------|-------------------------------------------|---------|
