@@ -30,7 +30,7 @@ To determine successful completion of the iteration, we check all the service fu
 |    2     | Login functionality | Return userId & Forwards Budgeteer home page or in case userName or password incorrect stay in current page. |
 |    3     | Logout functionality | Destroys the cookie in the clients host, after logging out client shouldn't be able to view any of the privileged pages (Pages that requires being logged in). |
 |    4     | View all budgeteer budgets list functionality | Verify that all the Budget objects are presented with the appropriate functionality for each Budget, derived from the Budgeteer permission in that specific Budget. |
-|    5     | Edit budgeteer properties functionality |  |
+|    5     | Edit budgeteer properties functionality | Verify that the Edit Budgeteer Properties page is loaded with the correct Budgeteer information, and after submitting the changes, verify that all changes has been applied. |
 |    6     | Add & Edit budget entries functionality | |
 |    7     | Edit budget properties functionality | |
 |    8     | Viewing a budget functionality | |
