@@ -35,7 +35,7 @@ To determine successful completion of the iteration, we check all the service fu
 |    7     | Edit budget properties functionality | Verify that the Edit Budget Properties page is loaded with the correct Budget information, and after submitting the changes, verify that all changes has been applied. | 
 |    8     | Viewing a budget functionality  | Verify that all Budget entries are present, and derived from permissions, the ability to add, remove, or edit entries. additionally, verify that the budget data is displayed correctly in the pie charts. |
 |    9     | Budget creation functionality | Verifying that after creating a Budget, the Budget indeed appears in the Budgets page, additionally, verify that the budget appears in the Budget page of all the other Budgeteers included in this Budget with the correct permission - Manager permission for the creator, Partner/Viewer permission for every other Budgeteer included. |
-|    10    | Notifications functionality | |
+|    10    | Notifications functionality | Verify that the Notification appears on all Budgeteer accounts that are the destination for that Notification object, and also has their settings set to show that Notification type. |
 
 # Roles
 
