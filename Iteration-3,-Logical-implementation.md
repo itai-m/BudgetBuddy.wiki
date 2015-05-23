@@ -1,0 +1,75 @@
+# Goals Iteration 3
+- Implement the connection between the user interface created in iteration 1 to the database API created in
+  iteration 2. The implementation will be by creatimg logicl functions that will execute the connection.
+
+
+
+# Implementation Evaluation Plan
+
+| #        |           Title                       | 
+|----------|---------------------------------------|
+|    1     | Registration functionality |
+|    2     | Login functionality |
+|    3     | Logout functionality |
+|    4     | View all budgeteer budgets list functionality |
+|    5     | Edit budgeteer properties functionality |  
+|    6     | Add & Edit budget entries functionality |
+|    7     | Edit budget properties functionality |
+|    8     | Viewing a budget functionality |
+|    9     | Budget creation functionality |
+|    10    | Notifications functionality |
+
+
+
+# Unit Test
+To determine successful completion of the iteration, we check all the service functionality of submit,retreive and modify data to BudgetBuddy DB.
+
+| #        |           Unit Test                       | Outcome |
+|----------|-------------------------------------------|---------|
+|    1     | Registration functionality |
+|    2     | Login functionality | Return userId & Forwards Budgeteer home page or in case userName or password incorrect stay in current page |
+|    3     | Logout functionality | |
+|    4     | View all budgeteer budgets list functionality | |
+|    5     | Edit budgeteer properties functionality |  |
+|    6     | Add & Edit budget entries functionality | |
+|    7     | Edit budget properties functionality | |
+|    8     | Viewing a budget functionality | |
+|    9     | Budget creation functionality | |
+|    10    | Notifications functionality | |
+
+# Roles
+
+### Product Owner
+TBD.
+
+### Scrum Master
+Rotem
+
+### Develop
+Nadav <br>
+Itai <br>
+Liran <br>
+Rotem 
+
+### Testing
+Nadav
+
+# Iteration Goals Progression
+[Iteration 3 Goals - Github Issues](https://github.com/itai-m/BudgetBuddy/milestones/Iteration%203) <br>
+[Iteration 3 Board - Gissues](http://gissues.com/?repo=itai-m%2FBudgetBuddy)
+
+# Relevant Diagram
+[CRC Cards](http://i.imgur.com/hJJoc7X.jpg) 
+<br> 
+[ Class/Object Diagrams](http://i.imgur.com/axF6WUM.jpg) 
+<br>
+[Software Requirements Specification Document - User Story](https://github.com/itai-m/BudgetBuddy/blob/master/ProjectPlanningFiles/srsv4.docx)
+
+
+# Iteration Summary
+## Before Task Board
+[Imgur](http://i.imgur.com/ZeiTYrg.png)
+## After Task Board
+TODO
+## Meetings Summary
+TODO
