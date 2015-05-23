@@ -26,7 +26,7 @@ To determine successful completion of the iteration, we check all the service fu
 
 | #        |           Unit Test                       | Outcome |
 |----------|-------------------------------------------|---------|
-|    1     | Registration functionality |
+|    1     | Registration functionality | Validate Password and Confirm Password fields, then send Username and Email fields for existence check against the Datastore, if fails - reload the page and mark the problematic fields, if it succeeds, send the data as a Budgeteer object to the Datastore, store the received userId in the client host as cookie, and redirect to the main page. 
 |    2     | Login functionality | Return userId & Forwards Budgeteer home page or in case userName or password incorrect stay in current page |
 |    3     | Logout functionality | |
 |    4     | View all budgeteer budgets list functionality | |
