@@ -32,7 +32,7 @@ To determine successful completion of the iteration, we check all the service fu
 |    4     | View all budgeteer budgets list functionality | Verify that all the Budget objects are presented with the appropriate functionality for each Budget, derived from the Budgeteer permission in that specific Budget. |
 |    5     | Edit budgeteer properties functionality | Verify that the Edit Budgeteer Properties page is loaded with the correct Budgeteer information, and after submitting the changes, verify that all changes has been applied. |
 |    6     | Add & Edit budget entries functionality | Adding entry: After submitting the entry, verify that it is being displayed in the Budget page.<br>Editing entry: Verify that the Edit an Entry page is loaded with the correct Entry data, and after submitting the changes, verify that the changes has been applied.|
-|    7     | Edit budget properties functionality | |
+|    7     | Edit budget properties functionality | Verify that all Budget entries are present, and derived from permissions, the ability to add, remove, or edit entries. additionally, verify that the budget data is displayed correctly in the pie charts. |
 |    8     | Viewing a budget functionality | |
 |    9     | Budget creation functionality | |
 |    10    | Notifications functionality | |
