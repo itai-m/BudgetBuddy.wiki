@@ -50,4 +50,4 @@ Rotem
 ## After Task Board
 TODO
 ## Meetings Summary
-TODO
+[Iteration 2 Summary](https://github.com/itai-m/BudgetBuddy/blob/master/ProjectPlanningFiles/iteration2/iteration2Summary.docx)
