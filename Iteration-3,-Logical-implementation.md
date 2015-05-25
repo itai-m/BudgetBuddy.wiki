@@ -67,7 +67,7 @@ Nadav
 
 # Iteration Summary
 ## Before Task Board
-[Imgur](http://i.imgur.com/ZeiTYrg.png)
+[Imgur](http://i.imgur.com/jvDDyBB.png)
 ## After Task Board
 TODO
 ## Meetings Summary
