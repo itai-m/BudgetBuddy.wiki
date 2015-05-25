@@ -48,6 +48,6 @@ Rotem
 ## Before Task Board
 [Imgur](http://i.imgur.com/ZeiTYrg.png)
 ## After Task Board
-TODO
+[Imgur](http://i.imgur.com/Z8LBQhL.png)
 ## Meetings Summary
 [Iteration 2 Summary](https://github.com/itai-m/BudgetBuddy/blob/master/ProjectPlanningFiles/iteration2/iteration2Summary.docx)
