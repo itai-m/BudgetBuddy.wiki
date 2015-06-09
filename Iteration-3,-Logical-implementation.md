@@ -69,6 +69,6 @@ Nadav
 ## Before Task Board
 [Imgur](http://i.imgur.com/jvDDyBB.png)
 ## After Task Board
-TODO
+[Imgur](http://imgur.com/zFYcT3a)
 ## Meetings Summary
 [Iteration 3 Summary](https://github.com/itai-m/BudgetBuddy/blob/master/ProjectPlanningFiles/iteration3/summary.docx)
