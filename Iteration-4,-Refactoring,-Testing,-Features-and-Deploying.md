@@ -38,7 +38,7 @@ TODO
 
 # Iteration Summary
 ## Before Task Board
-TODO
+[Imgur](http://imgur.com/nccENj7)
 ## After Task Board
 TODO
 ## Meetings Summary
