@@ -71,4 +71,4 @@ Nadav
 ## After Task Board
 TODO
 ## Meetings Summary
-TODO
+[Iteration 3 Summary](https://github.com/itai-m//itai-m/BudgetBuddy/blob/master/ProjectPlanningFiles/iteration3/summary.docx)
