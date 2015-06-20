@@ -1,8 +1,8 @@
 # Goals Iteration 4
-## Refactoring
-## Testing
-## Features
-## Deploying
+- Refactoring
+- Testing
+- Features
+- Deploying
 
 # Implementation Evaluation Plan
 
