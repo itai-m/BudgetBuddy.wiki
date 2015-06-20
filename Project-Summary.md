@@ -63,7 +63,8 @@ As the project progressed, the team work has improved, we learned to recognize e
 - During the project, the project mentors has given us technical and practical advice, that assisted us in understanding and executing our ideas with the different technologies. <br>At the end of each iteration the mentors has given us knowledge that assisted us in the next iteration.
 
 ### Future plans for the product
-- We currently have no plans to continue the project, as it's in his final state.<br>
+- We currently have no plans to continue the project, as it's in his final state.
+
 ### Course Summary
 - The course has given us knowledge and instruments in planning, designing and executing a project of this magnitude from its inception to a working production state.
 - The course has exposed us to a various new technologies that was unfamiliar for us.
