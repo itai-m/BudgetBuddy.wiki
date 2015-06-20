@@ -17,7 +17,6 @@
 |    7     | Adding avatar image and avatar selection page. |
 |    8     | Refactoring the registration page to contain only the minimum required information. |
 |    9     | Reworking the tag functionality |
-# Unit Tests
 
 # Roles
 
