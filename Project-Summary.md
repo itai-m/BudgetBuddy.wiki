@@ -21,3 +21,15 @@ The work throughout the project was pleasant thanks to that value.
 - Accountability: For most of the time, the team members were aware of the objectives they had to complete, and when some objectives could not be met, the member took accountability for it.
 - Professionalism: The team members accepted the challenges of working in unfamiliar environment and technologies, and completed his objective in a professional manner.
  
+# Iterations effectiveness
+- The division of the project into iteration helped us to build the project in a modular way.
+- Each iteration had its own goals that helped us focus.
+- The iteration length was a little tight, but all in all we met our goals.
+
+# Reflections on the project
+## Lessons learned
+- **Researching and learning of new technologies before starting to use them**: During the project we weren't acquired with large portions of the technologies used, such as: Django, Datastore, JSON and combining those together in order to achieve a functioning project.
+The fact we didn't do our research caused us to spend time in the beginning of each iteration.
+- **Combining different templates (HTML/CSS)**: Since we worked in parallel creating the website layout, there has been a lot of HTML/CSS collisions, the lack of short-term integration caused us to lose some time when combining everything together.
+- **Providing a visual product to the customer at the end of each iteration**: In iteration 2, we focused on building the Datastore module and API, and even though it provided us with important infrastructure for the future iteration, it did not provide a visual product to the customer to show progress.
+- **Meeting the code convention agreed upon**: In the project planning stage, we agreed to a certain coding convention, but during the project we did not enforce them, which resulted in a non-consistent code, and caused us some time at Iteration 4 when we refactored most of the code to fit the convention.
