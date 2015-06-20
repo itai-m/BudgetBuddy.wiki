@@ -43,3 +43,13 @@ As the project progressed, the team work has improved, we learned to recognize e
 - **Meeting the goals in the given time constraints**: At the end of each iteration, all the goals were successfully achieved (And sometime we even added a little extra).
 - **Arranging of the project files**: The arrangement of the project files were done in a solid manner, separating them into folder by categories - for example, Django pages, static content, templates etc.
 - **Validation**: Validated invalid/missing input, maximum characters constraint, checking invalid URL, hashing the user password in the Datastore, permission by BudgetBuddy defined permission-levels and by valid cookies to represent a logged-in user, preventing duplicate requests by disabling the button after the first click, and enabling it when getting a success back from the server side.
+
+## Project development process (Agile):
+- Inception
+- Drafting the SRS document.
+- Drafting the SDS document.
+- Iteration 0 - ZFR - Providing the an initial product with minimal functionality.
+- Iteration 1 - Site interface design - Designing the layout for the website without functionality.
+- Iteration 2 - Datastore API - Design the Datastore models, implementing and providing an API for the Datastore.
+- Iteration 3 - Logical implementation - Implementing the logic, and lacing the logic with the site layout and the Datastore API to bring the product to production state.
+- Iteration 4 - Testing, refactoring, features and deployment - Finalizing the code, adding new features, adding various validations and deployment of the product.
