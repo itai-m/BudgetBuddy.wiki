@@ -50,4 +50,4 @@ Rotem
 ## After Task Board
 [Imgur](http://i.imgur.com/Z8LBQhL.png)
 ## Meetings Summary
-[Iteration 2 Summary](https://github.com/itai-m/BudgetBuddy/blob/master/ProjectPlanningFiles/iteration2/iteration2Summary.docx)
+[Iteration 2 Summary](https://github.com/itai-m/BudgetBuddy/blob/dev/ProjectPlanningFiles/iteration2/iteration2Summary.docx)
