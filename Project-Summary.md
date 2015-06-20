@@ -58,6 +58,7 @@ As the project progressed, the team work has improved, we learned to recognize e
 ### Tools used
 - **GitHub**: Contributed a lot to the parallel work between the team members, and assisted in managing and synchronizing the source code.
 - **PyCharm**: This IDE has assisted us in many ways, since it provided support for all the languages we used in the project - Javascript, Pytohn, HTML, CSS and additionally, it provides support with Google App Engine so you can run the code directly from the IDE without using the Google App Engine Launcher.
+
 ### Working with the project mentors
 - During the project, the project mentors has given us technical and practical advice, that assisted us in understanding and executing our ideas with the different technologies. 
 At the end of each iteration the mentors has given us knowledge that assisted us in the next iteration.
