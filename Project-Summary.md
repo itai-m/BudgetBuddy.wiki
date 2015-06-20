@@ -54,8 +54,14 @@ As the project progressed, the team work has improved, we learned to recognize e
 - Iteration 3 - Logical implementation - Implementing the logic, and lacing the logic with the site layout and the Datastore API to bring the product to production state.
 - Iteration 4 - Testing, refactoring, features and deployment - Finalizing the code, adding new features, adding various validations and deployment of the product.
 
-## Summary
-### Tools used
-- **GitHub**: Contributed a lot to the parallel work between the team members, and assisted in managing and synchronizing the source code.
-- **PyCharm**: This IDE has assisted us in many ways, since it provided support for all the languages we used in the project - Javascript, Pytohn, HTML, CSS and additionally, it provides support with Google App Engine so you can run the code directly from the IDE without using the Google App Engine Launcher.
 
+### Working with the project mentors
+- During the project, the project mentors has given us technical and practical advice, that assisted us in understanding and executing our ideas with the different technologies. 
+At the end of each iteration the mentors has given us knowledge that assisted us in the next iteration.
+### Future plans for the product
+- We currently have no plans to continue the project, as it's in his final state.
+### Course Summary
+- The course has given us knowledge and instruments in planning, designing and executing a project of this magnitude from its inception to a working production state.
+- The course has exposed us to a various new technologies that was unfamiliar for us.
+- The course has taught us to work with source control (git and GitHub) in an appropriate way.
+- The course has given us the experience of working as a team.
