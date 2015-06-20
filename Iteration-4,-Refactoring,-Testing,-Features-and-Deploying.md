@@ -19,21 +19,22 @@
 |    9     | Reworking the tag functionality |
 # Unit Tests
 
-| #        |           Unit Test                       | Outcome |
-|----------|-------------------------------------------|---------|
-|    1     | TODO | TODO
 # Roles
 
 ### Product Owner
 TBD.
 
 ### Scrum Master
-TODO
+Nadav
 ### Develop
-TODO
+Nadav
+Itai
+Rotem
+Liran
 
 ### Testing
-TODO
+Itai 
+Liran
 
 # Iteration Goals Progression
 TODO
