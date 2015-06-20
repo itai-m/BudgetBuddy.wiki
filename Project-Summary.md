@@ -33,3 +33,8 @@ The fact we didn't do our research caused us to spend time in the beginning of e
 - **Combining different templates (HTML/CSS)**: Since we worked in parallel creating the website layout, there has been a lot of HTML/CSS collisions, the lack of short-term integration caused us to lose some time when combining everything together.
 - **Providing a visual product to the customer at the end of each iteration**: In iteration 2, we focused on building the Datastore module and API, and even though it provided us with important infrastructure for the future iteration, it did not provide a visual product to the customer to show progress.
 - **Meeting the code convention agreed upon**: In the project planning stage, we agreed to a certain coding convention, but during the project we did not enforce them, which resulted in a non-consistent code, and caused us some time at Iteration 4 when we refactored most of the code to fit the convention.
+
+## Facing challenges
+- **Teamwork**: Since and no team member had experience at working in a project of this magnitude, at the beginning of the project, it was challenging to coordinate and cooperate.
+As the project progressed, the team work has improved, we learned to recognize each member weaknesses and strengths and assign the tasks accordingly.
+- **New technologies**: During the project we were exposed to several new technologies, since no team member had experience with these technologies, we had to to put aside some time dedicated to understand the manner of using team and how to tie them together, and bring the project to its final completed state.
