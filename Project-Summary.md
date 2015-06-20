@@ -38,3 +38,7 @@ The fact we didn't do our research caused us to spend time in the beginning of e
 - **Teamwork**: Since and no team member had experience at working in a project of this magnitude, at the beginning of the project, it was challenging to coordinate and cooperate.
 As the project progressed, the team work has improved, we learned to recognize each member weaknesses and strengths and assign the tasks accordingly.
 - **New technologies**: During the project we were exposed to several new technologies, since no team member had experience with these technologies, we had to to put aside some time dedicated to understand the manner of using team and how to tie them together, and bring the project to its final completed state.
+
+## Conservation points:
+- **Meeting the goals in the given time constraints**: At the end of each iteration, all the goals were successfully achieved (And sometime we even added a little extra).
+- **Arranging of the project files**: The arrangement of the project files were done in a solid manner, separating them into folder by categories - for example, django pages, static content, templates etc.
