@@ -41,4 +41,5 @@ As the project progressed, the team work has improved, we learned to recognize e
 
 ## Conservation points:
 - **Meeting the goals in the given time constraints**: At the end of each iteration, all the goals were successfully achieved (And sometime we even added a little extra).
-- **Arranging of the project files**: The arrangement of the project files were done in a solid manner, separating them into folder by categories - for example, django pages, static content, templates etc.
+- **Arranging of the project files**: The arrangement of the project files were done in a solid manner, separating them into folder by categories - for example, Django pages, static content, templates etc.
+- **Validation**: Validated invalid/missing input, maximum characters constraint, checking invalid URL, hashing the user password in the Datastore, permission by BudgetBuddy defined permission-levels and by valid cookies to represent a logged-in user, preventing duplicate requests by disabling the button after the first click, and enabling it when getting a success back from the server side.
