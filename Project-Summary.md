@@ -1,6 +1,6 @@
 # Iteration 4 Summary
 [Iteration 4](#)
-# Project Summary
+# Project Summary Presentation
 [Project Summary](https://github.com/itai-m/BudgetBuddy/blob/master/ProjectPlanningFiles/final/BudgetBuddy%20-%20Final.pptx)
 # Updated project documents
 - [Updated SRS](https://github.com/itai-m/BudgetBuddy/blob/master/ProjectPlanningFiles/SRS.docx)
