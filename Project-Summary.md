@@ -3,7 +3,7 @@
 # Project Summary Presentation
 [Project Summary Presentation](https://github.com/itai-m/BudgetBuddy/blob/master/ProjectPlanningFiles/final/BudgetBuddy%20-%20Final.pptx)
 # Updated project documents
-- [Updated SRS](https://github.com/itai-m/BudgetBuddy/blob/master/ProjectPlanningFiles/SRS.docx)
+###[Updated SRS](https://github.com/itai-m/BudgetBuddy/blob/master/ProjectPlanningFiles/SRS.docx)
 # Product durability 
 ## Input validation:
 - Valid email validation (contains the '@' character).
