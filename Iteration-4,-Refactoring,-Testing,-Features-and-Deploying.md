@@ -44,8 +44,8 @@ TODO
 
 # Iteration Summary
 ## Before Task Board
-[Imgur](http://imgur.com/nccENj7)
+[Imgur](http://i.imgur.com/QQKMY6V.png)
 ## After Task Board
-TODO
+[Imgur](http://i.imgur.com/zqaJhZd.png)
 ## Meetings Summary
 TODO
