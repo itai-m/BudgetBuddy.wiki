@@ -36,10 +36,8 @@ Itai
 Liran
 
 # Iteration Goals Progression
-TODO
-
-# Relevant Diagram
-TODO
+[Iteration 4 Goals - Github Issues](https://github.com/itai-m/BudgetBuddy/milestones/Iteration%204) <br>
+[Iteration 4 Board - Gissues](http://gissues.com/?repo=itai-m%2FBudgetBuddy)
 
 
 # Iteration Summary
