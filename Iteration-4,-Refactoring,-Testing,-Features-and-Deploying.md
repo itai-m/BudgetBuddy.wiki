@@ -21,7 +21,7 @@
 # Roles
 
 ### Product Owner
-TBD.
+All Team
 
 ### Scrum Master
 Nadav
